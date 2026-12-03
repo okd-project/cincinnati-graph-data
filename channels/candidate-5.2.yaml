@@ -1,0 +1,7 @@
+feeder:
+  delay: PT0H
+  filter: (5[.]1|5[.]2)[.][0-9]-okd-scos[.].*
+  name: candidate
+name: candidate-5.2
+versions:
+  - 5.1.0-okd-scos.ec.7
