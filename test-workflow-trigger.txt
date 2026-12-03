@@ -1,0 +1,2 @@
+This file tests that GitHub Actions workflows trigger automatically on fork PRs.
+It can be safely removed after verification.
